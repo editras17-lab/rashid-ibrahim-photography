@@ -1,1 +1,3 @@
-# rashid-ibrahim-photography
+# Rashid Ibrahim Photography
+
+Public gallery: 82 photographs. Auto-updated from the curated public gallery; private photos are never included.
