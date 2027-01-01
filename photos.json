@@ -828,5 +828,55 @@
   "alt": "Birds rest on a street lamp as golden sunset clouds glow above silhouetted trees, with the Burj Khalifa in the distance.",
   "w": 900,
   "h": 1200
+ },
+ {
+  "id": 84,
+  "title": "Mosque Dome Between Towers at Sunset",
+  "cat": "Mosque \u00b7 Dubai",
+  "category": "Mosque",
+  "sub": "A mosque dome and minaret glow under a golden sunset sky between towers.",
+  "alt": "A mosque dome and minaret glow under a golden sunset sky between towers.",
+  "w": 900,
+  "h": 1200
+ },
+ {
+  "id": 85,
+  "title": "Blue Hour Skyline",
+  "cat": "City \u00b7 Dubai",
+  "category": "City",
+  "sub": "A city skyline rests under a deep blue evening sky.",
+  "alt": "A city skyline rests under a deep blue evening sky.",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "id": 86,
+  "title": "Moon over the Flowering Tree",
+  "cat": "Nature \u00b7 Dubai",
+  "category": "Nature",
+  "sub": "A bright moon shines over a flowering tree at night.",
+  "alt": "A bright moon shines over a flowering tree at night.",
+  "w": 900,
+  "h": 1200
+ },
+ {
+  "id": 87,
+  "title": "City Lights in Motion",
+  "cat": "Light \u00b7 Dubai",
+  "category": "Light",
+  "sub": "City lights blur into ribbons at dusk.",
+  "alt": "City lights blur into ribbons at dusk.",
+  "w": 1200,
+  "h": 900
+ },
+ {
+  "id": 88,
+  "title": "Golden Sunset over the Trees",
+  "cat": "Sunset \u00b7 Dubai",
+  "category": "Sunset",
+  "sub": "Golden clouds glow above silhouetted trees with a distant tower.",
+  "alt": "Golden clouds glow above silhouetted trees with a distant tower.",
+  "w": 900,
+  "h": 1200
  }
 ]
