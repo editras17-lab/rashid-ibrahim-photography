@@ -878,5 +878,25 @@
   "alt": "Golden clouds glow above silhouetted trees with a distant tower.",
   "w": 900,
   "h": 1200
+ },
+ {
+  "id": 502,
+  "title": "Telecom Tower in a Cloudy Night Sky",
+  "cat": "Night",
+  "category": "Night",
+  "sub": "A telecom tower rises into a cloudy night sky.",
+  "alt": "A telecom tower rises into a cloudy night sky.",
+  "w": 900,
+  "h": 1200
+ },
+ {
+  "id": 503,
+  "title": "Golden Tower Against the Night Sky",
+  "cat": "Building",
+  "category": "Building",
+  "sub": "A golden tower rises into a deep blue night sky beside a drifting cloud.",
+  "alt": "A golden tower rises into a deep blue night sky beside a drifting cloud.",
+  "w": 900,
+  "h": 1200
  }
 ]
