@@ -938,5 +938,15 @@
   "alt": "A telecom tower rises diagonally into a dark night sky above trees and pale clouds.",
   "w": 1200,
   "h": 900
+ },
+ {
+  "id": 513,
+  "title": "Telecom Tower Under Night Sky",
+  "cat": "Night",
+  "category": "Night",
+  "sub": "A telecom tower with a red light rises into a deep blue night sky above trees and scattered clouds.",
+  "alt": "A telecom tower with a red light rises into a deep blue night sky above trees and scattered clouds.",
+  "w": 900,
+  "h": 1200
  }
 ]
