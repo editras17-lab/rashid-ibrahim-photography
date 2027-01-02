@@ -928,5 +928,15 @@
   "alt": "Looking up at lit tower windows against a deep blue night sky filled with drifting clouds.",
   "w": 900,
   "h": 1200
+ },
+ {
+  "id": 512,
+  "title": "Telecom Tower at Night",
+  "cat": "Night",
+  "category": "Night",
+  "sub": "A telecom tower rises diagonally into a dark night sky above trees and pale clouds.",
+  "alt": "A telecom tower rises diagonally into a dark night sky above trees and pale clouds.",
+  "w": 1200,
+  "h": 900
  }
 ]
