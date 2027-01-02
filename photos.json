@@ -898,5 +898,25 @@
   "alt": "A golden tower rises into a deep blue night sky beside a drifting cloud.",
   "w": 900,
   "h": 1200
+ },
+ {
+  "id": 504,
+  "title": "Minaret Above the Trees",
+  "cat": "Mosque",
+  "category": "Mosque",
+  "sub": "A mosque minaret rising above trees under a cloudy sky.",
+  "alt": "A mosque minaret rising above trees under a cloudy sky.",
+  "w": 900,
+  "h": 1200
+ },
+ {
+  "id": 509,
+  "title": "Telecom Tower Among Clouds",
+  "cat": "City",
+  "category": "City",
+  "sub": "A telecom tower rises into a blue sky filled with clouds.",
+  "alt": "A telecom tower rises into a blue sky filled with clouds.",
+  "w": 900,
+  "h": 1200
  }
 ]
